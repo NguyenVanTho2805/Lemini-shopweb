@@ -1,5 +1,5 @@
 # ═══════════════════════════════════════════════════════
-#  MASTER PROMPT — MIRA EMB WEBSHOP
+#  MASTER PROMPT — LEMINI WEBSHOP
 #  Copy toàn bộ phần dưới đây, paste vào đầu mỗi cuộc trò chuyện
 # ═══════════════════════════════════════════════════════
 
@@ -7,7 +7,7 @@
 
 ## 🧠 BỐI CẢNH DỰ ÁN
 
-Bạn đang giúp tôi xây dựng webshop **Mira Emb** — cửa hàng bán sản phẩm thêu tay handmade Việt Nam.
+Bạn đang giúp tôi xây dựng webshop **Lemini** — cửa hàng bán sản phẩm thêu tay handmade Việt Nam.
 
 Tham khảo thiết kế từ: **coolmate.me** (phong cách, cấu trúc) nhưng áp dụng cho thương hiệu thêu tay nữ tính.
 
@@ -176,9 +176,9 @@ import { formatPrice } from '@/lib/utils'
 ## 🎯 THÔNG TIN THƯƠNG HIỆU
 
 ```
-Tên shop:      Mira Emb
+Tên shop:      Lemini
 Tagline:       "Từng mũi kim là một tình yêu"
-Handle:        @miraemb.vn
+Handle:        @lemini.vn
 Sản phẩm:      Thêu tay handmade (tranh thêu, vòng thêu, bộ kit DIY, quà tặng)
 Khách hàng:    Nữ, 18–35 tuổi, thích handmade, thẩm mỹ tốt
 Tông giọng:    Ấm áp, chân thành, nghệ thuật — KHÔNG formal, KHÔNG sales-y

@@ -1,4 +1,4 @@
-# Sơ Đồ Cấu Trúc Dự Án — Webshop Mira Emb
+# Sơ Đồ Cấu Trúc Dự Án — Webshop Lemini
 
 > **Stack:** Next.js 16 · React 19 · TypeScript · CSS-in-JSX  
 > **Cổng:** User `localhost:3000` · Admin `localhost:3001`

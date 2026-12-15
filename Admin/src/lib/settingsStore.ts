@@ -19,7 +19,7 @@ const DEFAULT: AppSettings = {
   storePhone: '0901 234 567',
   storeAddress: '12 Lê Lợi, Q.1, TP.HCM',
   bankAccount: '0123456789 - Vietcombank',
-  bankOwner: 'NGUYEN THI MIRA',
+  bankOwner: 'LEMINI SHOP',
   shippingFee: 30000,
   freeShippingThreshold: 500000,
 };

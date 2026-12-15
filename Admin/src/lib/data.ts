@@ -386,7 +386,7 @@ export const recentActivities = [
   {
     id: "6",
     type: "promo",
-    message: "Voucher MIRA20 được sử dụng 3 lần hôm nay",
+    message: "Voucher LEMINI20 được sử dụng 3 lần hôm nay",
     time: "3 giờ trước",
     color: "purple",
   },
@@ -396,7 +396,7 @@ export const promotions: Promotion[] = [
   {
     id: "1",
     name: "Khai trương tháng 5",
-    code: "MIRA20",
+    code: "LEMINI20",
     type: "percent",
     value: 20,
     usageLimit: 100,
