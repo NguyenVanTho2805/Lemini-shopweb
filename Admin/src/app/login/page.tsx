@@ -166,12 +166,6 @@ export default function LoginPage() {
             </button>
           </form>
 
-          {/* Hint */}
-          <div style={{ marginTop: 20, padding: "10px 12px", background: "rgba(255,255,255,0.04)", borderRadius: 7, border: "1px solid rgba(255,255,255,0.07)" }}>
-            <p style={{ fontSize: 11, color: "rgba(255,255,255,0.35)", textAlign: "center", lineHeight: 1.6 }}>
-              Demo: admin / admin123
-            </p>
-          </div>
         </div>
       </div>
     </div>
