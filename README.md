@@ -7,6 +7,8 @@ Full-stack e-commerce platform for a Vietnamese hand-embroidery brand (storefron
 | Storefront | `User/` | 3000 | Customer-facing shop |
 | Admin dashboard | `Admin/` | 3001 | Back-office management |
 
+**Live demo (storefront):** https://lemini-shopweb-z5rx.vercel.app
+
 ## Tech stack
 
 - Next.js 16 (App Router), React 19, TypeScript
